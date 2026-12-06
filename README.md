@@ -33,6 +33,15 @@ Espaço destinado à publicação de artigos, ensaios, resenhas bibliográficas 
   - Publicado em 25/11/2026.
   - Categoria: Marketing, sociedade e diversidade etária.
 
+- [002 | Marketing digital e economia da longevidade: o consumidor 60+ no comércio eletrônico brasileiro](002-marketing-digital-economia-da-longevidade.md)
+  - Publicado em 29/11/2026.
+  - Categoria: Marketing digital, longevidade, diversidade e inclusão.
+
+### Dezembro de 2026
+
+- [003 | Marca pessoal e posicionamento digital da mulher 50+: estratégias de marketing para a valorização da experiência profissional](003-marca-pessoal-posicionamento-digital-mulher-50mais.md)
+  - Publicado em 06/12/2026.
+  - Categoria: Marketing digital, marca pessoal, longevidade, diversidade e inclusão.
 
 ---
 
