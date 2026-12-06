@@ -8,6 +8,8 @@
 **Natureza:** Artigo de revisão bibliográfica narrativa e reflexão aplicada  
 **Ano:** 2026
 
+[Baixar o artigo em PDF](003-marca-pessoal-posicionamento-digital-mulher-50mais.pdf)
+
 ## Resumo
 
 O envelhecimento populacional, associado à transformação digital e às mudanças nas relações de trabalho, exige uma revisão das estratégias de marketing voltadas à valorização profissional das mulheres com 50 anos ou mais.
@@ -165,6 +167,8 @@ Os dados, divulgados em julho de 2026, também demonstram diferenças relevantes
 | Mulheres com dez anos ou mais | 91,1% |
 | Homens com dez anos ou mais | 89,9% |
 | Pessoas com 60 anos ou mais | 74,5% |
+
+![Uso da internet no Brasil em 2025. Os quatro percentuais estão na tabela acima.](figuras/003-uso-da-internet-brasil.svg)
 
 **Fonte:** IBGE, PNAD Contínua 2025, divulgação de 2026.
 
@@ -397,37 +401,21 @@ O valor profissional não deve ser determinado pela proximidade da juventude, ma
 
 Os títulos das obras estrangeiras são apresentados em tradução livre para o português. Os documentos originais podem ser consultados por meio dos endereços eletrônicos e identificadores DOI correspondentes.
 
-GORBATOV, Sergey; KHAPOVA, Svetlana N.; LYSOVA, Evgenia I. Marca pessoal: revisão sistemática interdisciplinar e agenda de pesquisa. *Frontiers in Psychology*, v. 9, artigo 2238, 2018.
+GORBATOV, Sergey; KHAPOVA, Svetlana N.; LYSOVA, Evgenia I. Personal Branding: Interdisciplinary Systematic Review and Research Agenda [Marca pessoal: revisão sistemática interdisciplinar e agenda de pesquisa]. *Frontiers in Psychology*, Lausanne, v. 9, artigo 2238, 2018. DOI: <https://doi.org/10.3389/fpsyg.2018.02238>. Acesso em: 6 dez. 2026.
 
-Disponível em: https://doi.org/10.3389/fpsyg.2018.02238
+GORBATOV, Sergey; KHAPOVA, Svetlana N.; LYSOVA, Evgenia I. Get Noticed to Get Ahead: The Impact of Personal Branding on Career Success [Tornar-se reconhecido para progredir: o impacto da marca pessoal no sucesso profissional]. *Frontiers in Psychology*, Lausanne, v. 10, artigo 2662, 2019. DOI: <https://doi.org/10.3389/fpsyg.2019.02662>. Acesso em: 6 dez. 2026.
 
-GORBATOV, Sergey; KHAPOVA, Svetlana N.; LYSOVA, Evgenia I. Tornar-se reconhecido para progredir: o impacto da marca pessoal no sucesso profissional. *Frontiers in Psychology*, v. 10, artigo 2662, 2019.
+INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). *Estatísticas de gênero: indicadores sociais das mulheres no Brasil*. 3. ed. Rio de Janeiro: IBGE, 2024. Disponível em: <https://biblioteca.ibge.gov.br/visualizacao/livros/liv102066_informativo.pdf>. Síntese do IBGE: <https://educa.ibge.gov.br/jovens/materias-especiais/22052-as-mulheres-do-brasil.html>. Acesso em: 6 dez. 2026.
 
-Disponível em: https://doi.org/10.3389/fpsyg.2019.02662
+INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). Proporção de usuários da internet no país ultrapassou 90% da população de 10 anos ou mais, em 2025. *Agência de Notícias IBGE*, Rio de Janeiro, 2 jul. 2026. Disponível em: <https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47408-proporcao-de-usuarios-da-internet-no-pais-ultrapassou-90-da-populacao-de-10-anos-ou-mais-em-2025>. Acesso em: 6 dez. 2026.
 
-IBGE. *Estatísticas de gênero: indicadores sociais das mulheres no Brasil*. 3. ed. Rio de Janeiro: IBGE, 2024.
+MELIOU, Elina; MALLETT, Oliver; ROSENBERG, Shoshanna. Being a Self-Employed Older Woman: From Discrimination to Activism [Ser uma mulher madura que trabalha por conta própria: da discriminação ao ativismo]. *Work, Employment and Society*, London, v. 33, n. 3, p. 529-538, 2019. DOI: <https://doi.org/10.1177/0950017018800235>. Acesso em: 6 dez. 2026.
 
-Disponível em: https://educa.ibge.gov.br/jovens/materias-especiais/22052-as-mulheres-do-brasil.html
+NEUMARK, David; BURN, Ian; BUTTON, Patrick. Is It Harder for Older Workers to Find Jobs? New and Improved Evidence from a Field Experiment [É mais difícil para trabalhadores mais velhos encontrar emprego? Novas evidências de um experimento de campo]. *Journal of Political Economy*, Chicago, v. 127, n. 2, p. 922–970, 2019. DOI: <https://doi.org/10.1086/701029>. Acesso em: 6 dez. 2026.
 
-IBGE. Proporção de usuários da internet no país ultrapassou 90% da população de 10 anos ou mais, em 2025. Agência de Notícias IBGE, 2 jul. 2026.
+ORGANIZAÇÃO PARA A COOPERAÇÃO E DESENVOLVIMENTO ECONÔMICO (OCDE). *OECD Employment Outlook 2025: Can We Get Through the Demographic Crunch?* [Perspectivas do emprego 2025: podemos superar o desafio demográfico?]. Paris: OECD Publishing, 2025. DOI: <https://doi.org/10.1787/194a947b-en>. Acesso em: 6 dez. 2026.
 
-Disponível em: https://agenciadenoticias.ibge.gov.br/agencia-de-noticias/2012-agencia-de-noticias/noticias/47408-proporcao-de-usuarios-da-internet-no-pais-ultrapassou-90-da-populacao-de-10-anos-ou-mais-em-2025
-
-MELIOU, Elina; MALLETT, Oliver; ROSENBERG, Shoshanna. Ser uma mulher madura que trabalha por conta própria: da discriminação ao ativismo. *Work, Employment and Society*, v. 33, n. 3, p. 529-538, 2019.
-
-Disponível em: https://doi.org/10.1177/0950017018800235
-
-NEUMARK, David; BURN, Ian; BUTTON, Patrick. É mais difícil para trabalhadores mais velhos encontrar emprego? Novas evidências de um experimento de campo. *Journal of Political Economy*, v. 127, n. 2, 2019.
-
-Disponível em: https://doi.org/10.1086/701029
-
-OCDE. *Perspectivas do emprego 2025: podemos superar o desafio demográfico?* Paris: OCDE, 2025.
-
-Disponível em: https://doi.org/10.1787/194a947b-en
-
-ORGANIZAÇÃO MUNDIAL DA SAÚDE. *Relatório mundial sobre o idadismo: resumo executivo*. Genebra: OMS, 2021.
-
-Disponível em: https://www.who.int/pt/publications/i/item/9789240020504
+ORGANIZAÇÃO MUNDIAL DA SAÚDE. *Relatório mundial sobre o idadismo: resumo executivo*. Washington, D.C.: Organização Pan-Americana da Saúde, 2021. ISBN 978-92-75-72430-9. Disponível em: <https://www.who.int/pt/publications/i/item/9789240020504>. Acesso em: 6 dez. 2026.
 
 ---
 
