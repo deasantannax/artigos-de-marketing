@@ -43,6 +43,10 @@ Espaço destinado à publicação de artigos, ensaios, resenhas bibliográficas 
   - Publicado em 06/12/2026.
   - Categoria: Marketing digital, marca pessoal, longevidade, diversidade e inclusão.
 
+- [004 | Marketing 5.0 e mulheres 50+: tecnologia a serviço da autonomia do consumidor](004-marketing-5-0-mulheres-50mais-autonomia-consumidor.md)
+  - Publicado em 22/12/2026.
+  - Categoria: Marketing digital, experiência do consumidor, longevidade e inclusão.
+
 ---
 
 © 2026 Andrea Sant’Anna. Todos os direitos reservados.
